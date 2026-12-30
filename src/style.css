@@ -58,6 +58,7 @@ html[lang='fa'] body {
   padding: 28px 16px 48px;
 }
 
+/* ---------- header ---------- */
 .top {
   display: flex;
   flex-wrap: wrap;
@@ -108,6 +109,7 @@ h1 {
   max-width: 62ch;
 }
 
+/* ---------- controls ---------- */
 .label {
   font-size: 11.5px;
   font-weight: 600;
@@ -185,6 +187,7 @@ button.small {
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
 }
 
+/* ---------- cards ---------- */
 .card {
   margin-top: 16px;
   padding: 18px;
@@ -241,6 +244,7 @@ button.rec.active .dot {
   border-radius: 2px;
 }
 
+/* ---------- drop zone ---------- */
 .drop {
   position: relative;
   display: flex;
@@ -302,6 +306,7 @@ button.rec.active .dot {
   margin-top: 4px;
 }
 
+/* ---------- file preview ---------- */
 .filebox {
   display: flex;
   flex-direction: column;
@@ -338,6 +343,7 @@ video {
   background: #000;
 }
 
+/* ---------- status and progress ---------- */
 .status,
 .notice {
   margin: 12px 0 0;
@@ -388,6 +394,7 @@ video {
   }
 }
 
+/* ---------- transcript ---------- */
 .thead {
   display: flex;
   flex-wrap: wrap;
@@ -451,6 +458,7 @@ video {
   text-align: center;
 }
 
+/* ---------- footer ---------- */
 footer {
   margin-top: 18px;
   color: var(--muted);
